@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flutter Debug (Pinned Java 17)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "debug",
+      "env": {
+        "JAVA_HOME": "C:\\Program Files\\Microsoft\\jdk-17.0.18.8-hotspot",
+        "PATH": "C:\\Program Files\\Microsoft\\jdk-17.0.18.8-hotspot\\bin;${env:PATH}"
+      }
+    }
+  ]
+}
